@@ -1,0 +1,6 @@
+# Edge Impulse model library (export your own)
+ES_inferencing/
+*.zip
+build/
+.vscode/
+.DS_Store
