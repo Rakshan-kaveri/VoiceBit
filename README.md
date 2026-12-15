@@ -15,7 +15,7 @@ It runs in two configurations:
 
 | ESP32 + LPC1768 (LCD output) | ESP32 only (LED output) |
 |:---:|:---:|
-| <img src="media/demo_lpc1768_lcd.gif" width="380"> | <img src="media/demo_esp32_leds.gif" width="220"> |
+| <img src="media/demo_lpc1768_lcd.gif" width="600"> | <img src="media/demo_esp32_leds.gif" width="340"> |
 | [Full video](media/demo_lpc1768_lcd.mp4) | [Full video](media/demo_esp32_leds.mp4) |
 
 <p align="center">
