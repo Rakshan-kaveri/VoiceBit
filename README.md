@@ -17,11 +17,11 @@ It runs in two configurations:
 
 ### ESP32 + LPC1768 (LCD output)
 
-https://github.com/user-attachments/assets/741c2173-66bf-4e19-b2ed-b289b77b8e53
+https://github.com/user-attachments/assets/c9c1cbe9-5a68-4cdb-afb1-d198ba9305b2
 
 ### ESP32 only (LED output)
 
-https://github.com/user-attachments/assets/c9c1cbe9-5a68-4cdb-afb1-d198ba9305b2
+https://github.com/user-attachments/assets/741c2173-66bf-4e19-b2ed-b289b77b8e53
 
 <p align="center">
   <img src="media/setup_esp32_lpc1768.jpg" width="480">
